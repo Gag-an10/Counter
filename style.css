@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  height: 100vh;
+  background-image: url('ex.png'); /* Replace with your uploaded image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  font-size: 2.2em;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+#count {
+  font-size: 4em;
+  color: #000;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.buttons {
+  margin: 15px 0;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 1em;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  margin: 5px;
+  transition: 0.3s ease;
+}
+
+button.increment {
+  background-color: #c62828; /* Red */
+}
+
+button.increment:hover {
+  background-color: #a51e1e;
+}
+
+button.save {
+  background-color: #2e7d32; /* Green */
+}
+
+button.save:hover {
+  background-color: #256528;
+}
+
+#saved-counts {
+  margin-top: 20px;
+  font-size: 1.2em;
+  color: #000;
+}
